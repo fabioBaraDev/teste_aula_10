@@ -13,6 +13,9 @@
 
 * Verfica o que esta atualmente alterado: `git status` 
 * Criar uma branch: `git checkout -b "Entrega_1"`
+* Adicionar arquivos; `git add .`
+* Criar um commit: `git commit -m "Entrega do trabalho CP2"`
+
 
 5 - Conceitos
  * Branch é uma versao do meu codigo a branch Main é a branch principal, quando eu preciso criar algo novo, eu crio uma branch nova e faco uma PR (Pull Request) para a main
